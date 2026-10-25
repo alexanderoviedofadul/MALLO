@@ -473,7 +473,7 @@ def render_sidebar_content(
         st.markdown(
             """
         <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px;">
-            <a href="https://github.com/bladealex9848/MALLO" target="_blank">
+            <a href="https://github.com/alexanderoviedofadul/MALLO" target="_blank" rel="noopener noreferrer">
                 <img src="https://img.shields.io/badge/GitHub-Repositorio-gray?logo=github&style=flat" alt="GitHub Repo">
             </a>
             <a href="https://www.malloia.com" target="_blank">
@@ -484,6 +484,9 @@ def render_sidebar_content(
         """,
             unsafe_allow_html=True,
         )
+        # Ayuda: el recorrido del producto y «Seguridad comprobada» (kit «confianza y recorrido», 25-oct-2026). Es una
+        # página estática que sirve Caddy desde web/publico/conozca/ (Streamlit no admite HTML con scripts propios).
+        st.link_button("📖 Recorrido y seguridad comprobada", "/conozca/", width="stretch")
 
         # Estado del Sistema
         with st.expander("🔧 Sistema", expanded=False):
@@ -1099,6 +1102,8 @@ def render_sidebar_content(
             3. **Personaliza el procesamiento** (opcional) en la configuración de la barra lateral.
             4. **Explora los resultados** en las diferentes pestañas de la respuesta.
             5. **Exporta la conversación** usando las opciones en la pestaña "Exportar".
+
+            Recorrido completo, capítulo a capítulo: [Conoce MALLO](/conozca/).
 
             #### Tipos de consultas recomendadas:
             - Preguntas complejas que requieren análisis profundo
@@ -1883,6 +1888,7 @@ def main():
 
         # Interfaz principal
         st.title("MALLO: MultiAgent LLM Orchestrator")
+        st.markdown("¿Primera vez aquí? [Conoce MALLO: recorrido y seguridad comprobada](/conozca/)")
 
         # Contenedor principal para el chat
         chat_container = st.container()

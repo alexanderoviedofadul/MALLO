@@ -26,6 +26,14 @@
 21. [Licencia](#licencia)
 22. [Contacto](#contacto)
 
+## Recorrido del producto y «Seguridad comprobada»
+
+**https://mallo.cedula360.tech/conozca/** — recorrido inmersivo (escenas, diapositivas y mapa) por cómo MALLO procesa
+una consulta, con la sección «Seguridad comprobada»: lo que dicen de este sitio herramientas públicas e independientes,
+con fecha, captura y enlace a la fuente. Estático (`web/publico/`) que sirve Caddy con CSP estricta, generado con el kit
+«confianza y recorrido» desde `web/conozca.json`. Detalle:
+[`docs/seguridad-comprobada-y-recorrido-2026-10-25.md`](docs/seguridad-comprobada-y-recorrido-2026-10-25.md).
+
 ## Descripción
 
 > **Nota de despliegue (2026-08-09)**: el auto-deploy estuvo descartando todos los push desde

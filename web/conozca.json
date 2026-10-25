@@ -1,0 +1,134 @@
+{
+  "clave": "mallo",
+  "producto": "MALLO",
+  "sitio": "mallo.cedula360.tech",
+  "idioma": "es",
+  "tratamiento": "tu",
+  "salida": "publico/conozca",
+  "base_kit": "/kit-confianza/",
+  "ruta_publica": "/conozca/",
+  "titulo_pagina": "Conoce MALLO · Recorrido",
+  "descripcion": "Recorrido por MALLO (MultiAgent LLM Orchestrator): cómo evalúa cada consulta, elige el agente adecuado entre varios proveedores de modelos, busca en la web y responde con el detalle de todo el proceso.",
+  "inicio_url": "/",
+  "estilos_extra": ["/conozca/fnt/fuentes.css"],
+  "tema": {
+    "fondo": "#262730",
+    "panel": "#31333F",
+    "acento": "#FF6B6B",
+    "sobre_acento": "#262730",
+    "texto": "#F0F2F6",
+    "fuente": "'Source Sans', 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "fuente_titulos": "'Source Sans', 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif"
+  },
+  "entrar": { "texto": "Abrir MALLO", "url": "/" },
+  "portada": {
+    "antetitulo": "MALLO · MultiAgent LLM Orchestrator",
+    "titulo": "Cada pregunta, al modelo que mejor la responde",
+    "sub": "Nueve capítulos, de lo general a lo específico: cómo MALLO evalúa tu consulta, elige el agente entre varios proveedores de modelos, se recupera si uno falla, busca en la web, consulta a especialistas y te deja ver y exportar todo el proceso.",
+    "flotantes": [
+      { "img": "/conozca/img/mallo-640.webp", "ancho": 640, "alto": 823 }
+    ]
+  },
+  "capitulos": [
+    {
+      "clave": "consulta",
+      "titulo": "Preguntas como en un chat, con tus documentos",
+      "rol": "Todos",
+      "necesidad": "Las preguntas de verdad casi nunca vienen solas: llegan con un PDF, una foto de un documento o un texto que hay que leer primero.",
+      "como": "Escribes tu consulta en el chat y, si hace falta, adjuntas archivos PDF, imágenes (JPG o PNG) o texto. Los documentos se procesan y su contenido entra en el contexto de la conversación.",
+      "resumen": "Chat con archivos adjuntos: PDF, imágenes y texto.",
+      "beneficio": "Preguntas sobre tus propios documentos sin copiarlos a mano en el chat.",
+      "cifra": "Adjuntos en PDF, JPG, PNG y TXT.",
+      "enlace": { "texto": "Abrir MALLO", "url": "/" }
+    },
+    {
+      "clave": "evaluacion",
+      "titulo": "Primero entiende qué le estás preguntando",
+      "rol": "Todos",
+      "necesidad": "No es lo mismo pedir un saludo que una demostración matemática o un análisis legal, y usar siempre el modelo más grande es lento y caro.",
+      "como": "Antes de responder, MALLO calcula la complejidad de la consulta (de 0 a 1) y clasifica su tipo: matemáticas, programación, legal y otros dominios. Con eso decide qué capacidades necesita la respuesta.",
+      "resumen": "Complejidad de 0 a 1 y tipo de consulta antes de elegir.",
+      "beneficio": "Las preguntas sencillas se responden rápido y las difíciles van a donde hace falta.",
+      "cifra": "Una puntuación de complejidad por consulta."
+    },
+    {
+      "clave": "agentes",
+      "titulo": "Elige el agente entre varios proveedores",
+      "rol": "Todos",
+      "necesidad": "Ningún modelo es el mejor en todo, y depender de un solo proveedor deja la herramienta a merced de sus caídas y sus precios.",
+      "como": "MALLO integra varios proveedores de modelos de lenguaje (en la nube y locales) y elige el agente adecuado por la similitud de tu consulta con la especialidad de cada uno, o entre los agentes generales por prioridad. Cada proveedor solo se activa si tiene su clave configurada.",
+      "resumen": "Selección del agente por especialidad entre varios proveedores.",
+      "beneficio": "Cada consulta va al modelo más indicado, no al único que hay.",
+      "cifra": "Proveedores en la nube y locales, activables uno por uno."
+    },
+    {
+      "clave": "respaldo",
+      "titulo": "Si un modelo falla, responde otro",
+      "rol": "Todos",
+      "necesidad": "Las APIs de modelos se caen, se saturan o devuelven respuestas vacías, y eso no puede dejarte sin respuesta.",
+      "como": "Si la respuesta falla o no es válida, MALLO reintenta automáticamente con agentes de respaldo, hasta tres veces.",
+      "resumen": "Reintento automático con agentes de respaldo.",
+      "beneficio": "Una caída de un proveedor no se convierte en una pregunta sin respuesta.",
+      "cifra": "Hasta tres agentes de respaldo por consulta."
+    },
+    {
+      "clave": "web",
+      "titulo": "Busca en la web cuando hace falta",
+      "rol": "Todos",
+      "necesidad": "Los modelos no saben lo que pasó después de su entrenamiento, y una respuesta sobre algo reciente sin fuentes no sirve.",
+      "como": "Una etapa opcional de búsqueda web enriquece el contexto antes de responder. Usa una cascada de buscadores: si el primero no responde, pasa al siguiente.",
+      "resumen": "Búsqueda web opcional con buscadores en cascada.",
+      "beneficio": "Las respuestas sobre temas recientes se apoyan en lo que dice la web hoy.",
+      "cifra": "Hasta cinco buscadores en cascada."
+    },
+    {
+      "clave": "etapas",
+      "titulo": "Meta-análisis y evaluación ética",
+      "rol": "Todos",
+      "necesidad": "Una sola respuesta de un solo modelo puede equivocarse con total seguridad, o pasar por alto un problema ético.",
+      "como": "Puedes activar desde la interfaz un meta-análisis que combina respuestas de varios modelos y una evaluación ética y de cumplimiento de la respuesta. Cada etapa se enciende o se apaga según la consulta.",
+      "resumen": "Combinar varias respuestas y revisar su ética, a elección.",
+      "beneficio": "Para las preguntas importantes, una respuesta contrastada y revisada.",
+      "cifra": "Etapas configurables desde la interfaz."
+    },
+    {
+      "clave": "especialistas",
+      "titulo": "Especialistas con corpus jurídico colombiano",
+      "rol": "Consultas legales",
+      "necesidad": "Una consulta legal necesita respuestas apoyadas en normas reales, no en lo que un modelo general cree recordar.",
+      "como": "MALLO tiene 26 asistentes especializados. Cuando tu consulta corresponde a uno, se resuelve su área y la pregunta va al Mentor jurídico de Cédula 360, que responde sobre un corpus jurídico colombiano.",
+      "resumen": "26 asistentes que responden sobre corpus jurídico colombiano.",
+      "beneficio": "Las preguntas legales se responden sobre fuentes del derecho colombiano.",
+      "cifra": "26 asistentes especializados."
+    },
+    {
+      "clave": "transparencia",
+      "titulo": "Ves todo el proceso y te lo llevas",
+      "rol": "Todos",
+      "necesidad": "Una respuesta de IA sin saber qué modelo la dio ni qué pasos siguió es difícil de confiar y de citar.",
+      "como": "Cada respuesta trae sus detalles en pestañas: el proceso seguido, el contexto de la conversación y los documentos cargados. La conversación completa o solo la última respuesta se exportan en Markdown.",
+      "resumen": "Detalles del proceso en pestañas y exportación a Markdown.",
+      "beneficio": "Sabes cómo se llegó a cada respuesta y te la llevas a tu documento.",
+      "cifra": "Exportación de la conversación o de la última respuesta."
+    },
+    {
+      "clave": "api",
+      "titulo": "Una API para integrarlo en otros sistemas",
+      "rol": "Desarrolladores",
+      "necesidad": "Lo que hace la interfaz también hace falta dentro de otras aplicaciones, sin abrir un navegador.",
+      "como": "MALLO expone una API REST para enviar consultas y recibir la respuesta orquestada. Se autentica con una clave en la cabecera X-API-Key (la propia de MALLO o una de Cédula 360) y tiene su documentación interactiva.",
+      "resumen": "API REST con clave por cabecera y documentación interactiva.",
+      "beneficio": "La orquestación de MALLO se usa desde cualquier sistema, con su propia clave.",
+      "cifra": "Autenticación con X-API-Key.",
+      "enlace": { "texto": "Ver la documentación de la API", "url": "/docs" }
+    }
+  ],
+  "cierre": {
+    "titulo": "Eso es MALLO",
+    "texto": "Evalúa tu consulta, elige el modelo, se recupera si falla, busca en la web y te muestra todo el proceso. Haz tu primera pregunta.",
+    "acciones": [
+      { "texto": "Abrir MALLO", "url": "/", "acento": true },
+      { "texto": "Documentación de la API", "url": "/docs" }
+    ]
+  }
+}

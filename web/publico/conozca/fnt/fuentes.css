@@ -1,0 +1,9 @@
+/* Source Sans (Adobe, licencia SIL Open Font License 1.1): la fuente de la interfaz de MALLO (la que sirve Streamlit con
+   su tema «sans serif»). Copia local para el recorrido, que no carga nada de terceros (CSP font-src self). */
+@font-face {
+  font-family: "Source Sans";
+  src: url("/conozca/fnt/source-sans-vf.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}

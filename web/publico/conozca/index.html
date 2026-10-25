@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es" class="rc-raiz rc-sin-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conoce MALLO · Recorrido</title>
+  <meta name="description" content="Recorrido por MALLO (MultiAgent LLM Orchestrator): cómo evalúa cada consulta, elige el agente adecuado entre varios proveedores de modelos, busca en la web y responde con el detalle de todo el proceso.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#262730">
+  <meta name="generator" content="kit confianza y recorrido 1.0.4">
+  <link rel="stylesheet" href="/conozca/fnt/fuentes.css">
+  <link rel="stylesheet" href="/kit-confianza/rc-recorrido.css?v=1.0.4">
+  <link rel="stylesheet" href="/kit-confianza/sc-seguridad.css?v=1.0.4">
+  <link rel="stylesheet" href="/conozca/tema.css?v=1.0.4">
+  <link rel="stylesheet" href="/conozca/marcas.css?v=1.0.4">
+  <script src="/kit-confianza/gsap/3.15.0/gsap.min.js" defer></script>
+  <script src="/kit-confianza/gsap/3.15.0/ScrollTrigger.min.js" defer></script>
+  <script src="/kit-confianza/gsap/3.15.0/ScrollToPlugin.min.js" defer></script>
+  <script src="/kit-confianza/gsap/3.15.0/Observer.min.js" defer></script>
+  <script src="/kit-confianza/gsap/3.15.0/SplitText.min.js" defer></script>
+  <script src="/kit-confianza/rc-recorrido.js?v=1.0.4" defer></script>
+  <script src="/kit-confianza/sc-seguridad.js?v=1.0.4" defer></script>
+</head>
+<body class="rc-pagina">
+<a class="rc-saltar" href="#contenido">Saltar al contenido</a>
+<div class="rc" data-rc data-rc-clave="mallo" data-total="9">
+  <header class="rc-cab">
+    <a class="rc-logo" href="/" aria-label="MALLO">
+      <span class="rc-logo-txt">MALLO</span>
+    </a>
+    <span class="rc-actual" data-rc-actual aria-live="polite">Portada</span>
+    <div class="rc-acciones">
+      <div class="rc-modo" role="group" aria-label="Cómo recorrerlo">
+        <button type="button" class="rc-btn" data-rc-modo-btn="escenas" aria-pressed="true" title="Escenas: se recorre desplazando la página"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3h8a3 3 0 013 3v12a3 3 0 01-3 3H8a3 3 0 01-3-3V6a3 3 0 013-3z"/><path d="M12 7v4"/></svg><span class="rc-rotulo">Escenas</span></button>
+        <button type="button" class="rc-btn" data-rc-modo-btn="diapositivas" aria-pressed="false" title="Diapositivas: un paso por pantalla, para proyectar (D)"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h18v11H3z"/><path d="M8 20h8"/><path d="M12 16v4"/></svg><span class="rc-rotulo">Diapositivas</span></button>
+        <button type="button" class="rc-btn" data-rc-modo-btn="mapa" aria-pressed="false" title="Mapa: todos los capítulos de un vistazo (M)"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v5"/><path d="M12 9H6v4"/><path d="M12 9h6v4"/><path d="M4 13h4v5H4z"/><path d="M16 13h4v5h-4z"/><path d="M10 2h4v3h-4z"/></svg><span class="rc-rotulo">Mapa</span></button>
+      </div>
+      <button type="button" class="rc-btn" data-rc-indice-abrir aria-haspopup="dialog" title="Todos los capítulos (I)"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h7v7H4z"/><path d="M13 4h7v7h-7z"/><path d="M4 13h7v7H4z"/><path d="M13 13h7v7h-7z"/></svg><span class="rc-rotulo">Índice</span></button>
+      <button type="button" class="rc-btn rc-solo-md" data-rc-pantalla aria-pressed="false" title="Pantalla completa (F)"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg><span class="rc-sr">Pantalla completa</span></button>
+      <a class="rc-btn-acento rc-solo-md" href="/"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/><path d="M14 4h5a1 1 0 011 1v14a1 1 0 01-1 1h-5"/></svg><span class="rc-rotulo">Abrir MALLO</span></a>
+    </div>
+    <div class="rc-progreso" aria-hidden="true"><span data-rc-progreso></span></div>
+  </header>
+  <nav class="rc-riel" aria-label="Capítulos" data-rc-riel>
+    <ol>
+      <li><a href="#inicio" data-rc-ir="inicio" aria-label="Portada"><span class="rc-punto"></span></a></li>
+      <li><a href="#cap-consulta" data-rc-ir="cap-consulta" aria-label="01 · Preguntas como en un chat, con tus documentos"><span class="rc-punto"></span><span class="rc-riel-num">01</span><span class="rc-riel-titulo">Preguntas como en un chat, con tus documentos</span></a></li>
+      <li><a href="#cap-evaluacion" data-rc-ir="cap-evaluacion" aria-label="02 · Primero entiende qué le estás preguntando"><span class="rc-punto"></span><span class="rc-riel-num">02</span><span class="rc-riel-titulo">Primero entiende qué le estás preguntando</span></a></li>
+      <li><a href="#cap-agentes" data-rc-ir="cap-agentes" aria-label="03 · Elige el agente entre varios proveedores"><span class="rc-punto"></span><span class="rc-riel-num">03</span><span class="rc-riel-titulo">Elige el agente entre varios proveedores</span></a></li>
+      <li><a href="#cap-respaldo" data-rc-ir="cap-respaldo" aria-label="04 · Si un modelo falla, responde otro"><span class="rc-punto"></span><span class="rc-riel-num">04</span><span class="rc-riel-titulo">Si un modelo falla, responde otro</span></a></li>
+      <li><a href="#cap-web" data-rc-ir="cap-web" aria-label="05 · Busca en la web cuando hace falta"><span class="rc-punto"></span><span class="rc-riel-num">05</span><span class="rc-riel-titulo">Busca en la web cuando hace falta</span></a></li>
+      <li><a href="#cap-etapas" data-rc-ir="cap-etapas" aria-label="06 · Meta-análisis y evaluación ética"><span class="rc-punto"></span><span class="rc-riel-num">06</span><span class="rc-riel-titulo">Meta-análisis y evaluación ética</span></a></li>
+      <li><a href="#cap-especialistas" data-rc-ir="cap-especialistas" aria-label="07 · Especialistas con corpus jurídico colombiano"><span class="rc-punto"></span><span class="rc-riel-num">07</span><span class="rc-riel-titulo">Especialistas con corpus jurídico colombiano</span></a></li>
+      <li><a href="#cap-transparencia" data-rc-ir="cap-transparencia" aria-label="08 · Ves todo el proceso y te lo llevas"><span class="rc-punto"></span><span class="rc-riel-num">08</span><span class="rc-riel-titulo">Ves todo el proceso y te lo llevas</span></a></li>
+      <li><a href="#cap-api" data-rc-ir="cap-api" aria-label="09 · Una API para integrarlo en otros sistemas"><span class="rc-punto"></span><span class="rc-riel-num">09</span><span class="rc-riel-titulo">Una API para integrarlo en otros sistemas</span></a></li>
+      <li><a href="#seguridad-comprobada" data-rc-ir="seguridad-comprobada" aria-label="Seguridad comprobada"><span class="rc-punto rc-punto-extra"></span><span class="rc-riel-titulo">Seguridad comprobada</span></a></li>
+    </ol>
+  </nav>
+  <main id="contenido" class="rc-escenas" data-rc-escenas>
+    <section class="rc-portada rc-momento" id="inicio" data-rc-escena="inicio" data-momento="portada" aria-labelledby="rc-titulo">
+      <div class="rc-capas" aria-hidden="true">
+        <div class="rc-halo" data-rc-prof="0.15"></div>
+        <div class="rc-pilar rc-pilar-a" data-rc-prof="0.35"></div>
+        <div class="rc-pilar rc-pilar-b" data-rc-prof="0.5"></div>
+        <img class="rc-flotante rc-flotante-1" src="/conozca/img/mallo-640.webp" alt="" width="640" height="823" decoding="async" data-rc-prof="0.55">
+      </div>
+      <div class="rc-portada-texto">
+        <p class="rc-antetitulo">MALLO · MultiAgent LLM Orchestrator</p>
+        <h1 class="rc-titulo" id="rc-titulo" data-rc-partir>Cada pregunta, al modelo que mejor la responde</h1>
+        <p class="rc-sub">Nueve capítulos, de lo general a lo específico: cómo MALLO evalúa tu consulta, elige el agente entre varios proveedores de modelos, se recupera si uno falla, busca en la web, consulta a especialistas y te deja ver y exportar todo el proceso.</p>
+        <div class="rc-cta">
+          <a class="rc-btn-acento rc-btn-lg" href="#cap-consulta" data-rc-ir="cap-consulta"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg> Comenzar</a>
+          <button type="button" class="rc-btn-claro rc-btn-lg" data-rc-indice-abrir aria-haspopup="dialog"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h7v7H4z"/><path d="M13 4h7v7h-7z"/><path d="M4 13h7v7H4z"/><path d="M13 13h7v7h-7z"/></svg> Índice</button>
+          <button type="button" class="rc-btn-claro rc-btn-lg" data-rc-modo-btn="mapa"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v5"/><path d="M12 9H6v4"/><path d="M12 9h6v4"/><path d="M4 13h4v5H4z"/><path d="M16 13h4v5h-4z"/><path d="M10 2h4v3h-4z"/></svg> Ver el mapa</button>
+          <a class="rc-btn-claro rc-btn-lg" href="#inicio" data-rc-continuar hidden><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 103-6.7"/><path d="M3 4v5h5"/><path d="M12 7v5l3 2"/></svg> Continuar donde ibas</a>
+        </div>
+        <p class="rc-teclas">Desplázate, o usa ← → · I abre el índice · D cambia a diapositivas · M abre el mapa · F pantalla completa</p>
+      </div>
+      <span class="rc-desplace" aria-hidden="true"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span>
+    </section>
+    <section class="rc-cap" id="cap-consulta" data-capitulo="consulta" data-rc-escena="cap-consulta" data-numero="1" data-titulo="Preguntas como en un chat, con tus documentos" aria-labelledby="cap-consulta-t" tabindex="-1">
+      <div class="rc-momento rc-necesidad" data-momento="necesidad">
+        <span class="rc-numero" aria-hidden="true" data-rc-prof="0.45" data-num="01"></span>
+        <div class="rc-necesidad-texto">
+          <p class="rc-etiqueta">Capítulo 1 · Todos</p>
+          <h2 class="rc-cap-titulo" id="cap-consulta-t">Preguntas como en un chat, con tus documentos</h2>
+          <p class="rc-grande" data-rc-iluminar>Las preguntas de verdad casi nunca vienen solas: llegan con un PDF, una foto de un documento o un texto que hay que leer primero.</p>
+        </div>
+      </div>
+      <div class="rc-momento rc-como rc-como--solo-texto" data-momento="como">
+        <div class="rc-como-fijo">
+          <div class="rc-como-texto">
+            <h3 class="rc-subtitulo">Cómo se resuelve</h3>
+            <p class="rc-como-p">Escribes tu consulta en el chat y, si hace falta, adjuntas archivos PDF, imágenes (JPG o PNG) o texto. Los documentos se procesan y su contenido entra en el contexto de la conversación.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rc-momento rc-gana" data-momento="gana">
+        <div class="rc-gana-texto">
+          <h3 class="rc-subtitulo">Lo que se gana</h3>
+          <p class="rc-beneficio">Preguntas sobre tus propios documentos sin copiarlos a mano en el chat.</p>
+          <p class="rc-cifra"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M8 12l3 3 5-6"/></svg><span>Adjuntos en PDF, JPG, PNG y TXT.</span></p>
+          <div class="rc-acciones-cap">
+            <a class="rc-btn-acento" href="/"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg> Abrir MALLO</a>
+            <button type="button" class="rc-btn-claro" data-rc-modo-btn="mapa"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v5"/><path d="M12 9H6v4"/><path d="M12 9h6v4"/><path d="M4 13h4v5H4z"/><path d="M16 13h4v5h-4z"/><path d="M10 2h4v3h-4z"/></svg> Ver en el mapa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="rc-cap" id="cap-evaluacion" data-capitulo="evaluacion" data-rc-escena="cap-evaluacion" data-numero="2" data-titulo="Primero entiende qué le estás preguntando" aria-labelledby="cap-evaluacion-t" tabindex="-1">
+      <div class="rc-momento rc-necesidad" data-momento="necesidad">
+        <span class="rc-numero" aria-hidden="true" data-rc-prof="0.45" data-num="02"></span>
+        <div class="rc-necesidad-texto">
+          <p class="rc-etiqueta">Capítulo 2 · Todos</p>
+          <h2 class="rc-cap-titulo" id="cap-evaluacion-t">Primero entiende qué le estás preguntando</h2>
+          <p class="rc-grande" data-rc-iluminar>No es lo mismo pedir un saludo que una demostración matemática o un análisis legal, y usar siempre el modelo más grande es lento y caro.</p>
+        </div>
+      </div>
+      <div class="rc-momento rc-como rc-como--solo-texto" data-momento="como">
+        <div class="rc-como-fijo">
+          <div class="rc-como-texto">
+            <h3 class="rc-subtitulo">Cómo se resuelve</h3>
+            <p class="rc-como-p">Antes de responder, MALLO calcula la complejidad de la consulta (de 0 a 1) y clasifica su tipo: matemáticas, programación, legal y otros dominios. Con eso decide qué capacidades necesita la respuesta.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rc-momento rc-gana" data-momento="gana">
+        <div class="rc-gana-texto">
+          <h3 class="rc-subtitulo">Lo que se gana</h3>
+          <p class="rc-beneficio">Las preguntas sencillas se responden rápido y las difíciles van a donde hace falta.</p>
+          <p class="rc-cifra"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M8 12l3 3 5-6"/></svg><span>Una puntuación de complejidad por consulta.</span></p>
+          <div class="rc-acciones-cap">
+            <button type="button" class="rc-btn-claro" data-rc-modo-btn="mapa"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v5"/><path d="M12 9H6v4"/><path d="M12 9h6v4"/><path d="M4 13h4v5H4z"/><path d="M16 13h4v5h-4z"/><path d="M10 2h4v3h-4z"/></svg> Ver en el mapa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="rc-cap" id="cap-agentes" data-capitulo="agentes" data-rc-escena="cap-agentes" data-numero="3" data-titulo="Elige el agente entre varios proveedores" aria-labelledby="cap-agentes-t" tabindex="-1">
+      <div class="rc-momento rc-necesidad" data-momento="necesidad">
+        <span class="rc-numero" aria-hidden="true" data-rc-prof="0.45" data-num="03"></span>
+        <div class="rc-necesidad-texto">
+          <p class="rc-etiqueta">Capítulo 3 · Todos</p>
+          <h2 class="rc-cap-titulo" id="cap-agentes-t">Elige el agente entre varios proveedores</h2>
+          <p class="rc-grande" data-rc-iluminar>Ningún modelo es el mejor en todo, y depender de un solo proveedor deja la herramienta a merced de sus caídas y sus precios.</p>
+        </div>
+      </div>
+      <div class="rc-momento rc-como rc-como--solo-texto" data-momento="como">
+        <div class="rc-como-fijo">
+          <div class="rc-como-texto">
+            <h3 class="rc-subtitulo">Cómo se resuelve</h3>
+            <p class="rc-como-p">MALLO integra varios proveedores de modelos de lenguaje (en la nube y locales) y elige el agente adecuado por la similitud de tu consulta con la especialidad de cada uno, o entre los agentes generales por prioridad. Cada proveedor solo se activa si tiene su clave configurada.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rc-momento rc-gana" data-momento="gana">
+        <div class="rc-gana-texto">
+          <h3 class="rc-subtitulo">Lo que se gana</h3>
+          <p class="rc-beneficio">Cada consulta va al modelo más indicado, no al único que hay.</p>
+          <p class="rc-cifra"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M8 12l3 3 5-6"/></svg><span>Proveedores en la nube y locales, activables uno por uno.</span></p>
+          <div class="rc-acciones-cap">
+            <button type="button" class="rc-btn-claro" data-rc-modo-btn="mapa"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v5"/><path d="M12 9H6v4"/><path d="M12 9h6v4"/><path d="M4 13h4v5H4z"/><path d="M16 13h4v5h-4z"/><path d="M10 2h4v3h-4z"/></svg> Ver en el mapa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="rc-cap" id="cap-respaldo" data-capitulo="respaldo" data-rc-escena="cap-respaldo" data-numero="4" data-titulo="Si un modelo falla, responde otro" aria-labelledby="cap-respaldo-t" tabindex="-1">
+      <div class="rc-momento rc-necesidad" data-momento="necesidad">
+        <span class="rc-numero" aria-hidden="true" data-rc-prof="0.45" data-num="04"></span>
+        <div class="rc-necesidad-texto">
+          <p class="rc-etiqueta">Capítulo 4 · Todos</p>
+          <h2 class="rc-cap-titulo" id="cap-respaldo-t">Si un modelo falla, responde otro</h2>
+          <p class="rc-grande" data-rc-iluminar>Las APIs de modelos se caen, se saturan o devuelven respuestas vacías, y eso no puede dejarte sin respuesta.</p>
+        </div>
+      </div>
+      <div class="rc-momento rc-como rc-como--solo-texto" data-momento="como">
+        <div class="rc-como-fijo">
+          <div class="rc-como-texto">
+            <h3 class="rc-subtitulo">Cómo se resuelve</h3>
+            <p class="rc-como-p">Si la respuesta falla o no es válida, MALLO reintenta automáticamente con agentes de respaldo, hasta tres veces.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rc-momento rc-gana" data-momento="gana">
+        <div class="rc-gana-texto">
+          <h3 class="rc-subtitulo">Lo que se gana</h3>
+          <p class="rc-beneficio">Una caída de un proveedor no se convierte en una pregunta sin respuesta.</p>
+          <p class="rc-cifra"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M8 12l3 3 5-6"/></svg><span>Hasta tres agentes de respaldo por consulta.</span></p>
+          <div class="rc-acciones-cap">
+            <button type="button" class="rc-btn-claro" data-rc-modo-btn="mapa"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v5"/><path d="M12 9H6v4"/><path d="M12 9h6v4"/><path d="M4 13h4v5H4z"/><path d="M16 13h4v5h-4z"/><path d="M10 2h4v3h-4z"/></svg> Ver en el mapa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="rc-cap" id="cap-web" data-capitulo="web" data-rc-escena="cap-web" data-numero="5" data-titulo="Busca en la web cuando hace falta" aria-labelledby="cap-web-t" tabindex="-1">
+      <div class="rc-momento rc-necesidad" data-momento="necesidad">
+        <span class="rc-numero" aria-hidden="true" data-rc-prof="0.45" data-num="05"></span>
+        <div class="rc-necesidad-texto">
+          <p class="rc-etiqueta">Capítulo 5 · Todos</p>
+          <h2 class="rc-cap-titulo" id="cap-web-t">Busca en la web cuando hace falta</h2>
+          <p class="rc-grande" data-rc-iluminar>Los modelos no saben lo que pasó después de su entrenamiento, y una respuesta sobre algo reciente sin fuentes no sirve.</p>
+        </div>
+      </div>
+      <div class="rc-momento rc-como rc-como--solo-texto" data-momento="como">
+        <div class="rc-como-fijo">
+          <div class="rc-como-texto">
+            <h3 class="rc-subtitulo">Cómo se resuelve</h3>
+            <p class="rc-como-p">Una etapa opcional de búsqueda web enriquece el contexto antes de responder. Usa una cascada de buscadores: si el primero no responde, pasa al siguiente.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rc-momento rc-gana" data-momento="gana">
+        <div class="rc-gana-texto">
+          <h3 class="rc-subtitulo">Lo que se gana</h3>
+          <p class="rc-beneficio">Las respuestas sobre temas recientes se apoyan en lo que dice la web hoy.</p>
+          <p class="rc-cifra"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M8 12l3 3 5-6"/></svg><span>Hasta cinco buscadores en cascada.</span></p>
+          <div class="rc-acciones-cap">
+            <button type="button" class="rc-btn-claro" data-rc-modo-btn="mapa"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v5"/><path d="M12 9H6v4"/><path d="M12 9h6v4"/><path d="M4 13h4v5H4z"/><path d="M16 13h4v5h-4z"/><path d="M10 2h4v3h-4z"/></svg> Ver en el mapa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="rc-cap" id="cap-etapas" data-capitulo="etapas" data-rc-escena="cap-etapas" data-numero="6" data-titulo="Meta-análisis y evaluación ética" aria-labelledby="cap-etapas-t" tabindex="-1">
+      <div class="rc-momento rc-necesidad" data-momento="necesidad">
+        <span class="rc-numero" aria-hidden="true" data-rc-prof="0.45" data-num="06"></span>
+        <div class="rc-necesidad-texto">
+          <p class="rc-etiqueta">Capítulo 6 · Todos</p>
+          <h2 class="rc-cap-titulo" id="cap-etapas-t">Meta-análisis y evaluación ética</h2>
+          <p class="rc-grande" data-rc-iluminar>Una sola respuesta de un solo modelo puede equivocarse con total seguridad, o pasar por alto un problema ético.</p>
+        </div>
+      </div>
+      <div class="rc-momento rc-como rc-como--solo-texto" data-momento="como">
+        <div class="rc-como-fijo">
+          <div class="rc-como-texto">
+            <h3 class="rc-subtitulo">Cómo se resuelve</h3>
+            <p class="rc-como-p">Puedes activar desde la interfaz un meta-análisis que combina respuestas de varios modelos y una evaluación ética y de cumplimiento de la respuesta. Cada etapa se enciende o se apaga según la consulta.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rc-momento rc-gana" data-momento="gana">
+        <div class="rc-gana-texto">
+          <h3 class="rc-subtitulo">Lo que se gana</h3>
+          <p class="rc-beneficio">Para las preguntas importantes, una respuesta contrastada y revisada.</p>
+          <p class="rc-cifra"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M8 12l3 3 5-6"/></svg><span>Etapas configurables desde la interfaz.</span></p>
+          <div class="rc-acciones-cap">
+            <button type="button" class="rc-btn-claro" data-rc-modo-btn="mapa"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v5"/><path d="M12 9H6v4"/><path d="M12 9h6v4"/><path d="M4 13h4v5H4z"/><path d="M16 13h4v5h-4z"/><path d="M10 2h4v3h-4z"/></svg> Ver en el mapa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="rc-cap" id="cap-especialistas" data-capitulo="especialistas" data-rc-escena="cap-especialistas" data-numero="7" data-titulo="Especialistas con corpus jurídico colombiano" aria-labelledby="cap-especialistas-t" tabindex="-1">
+      <div class="rc-momento rc-necesidad" data-momento="necesidad">
+        <span class="rc-numero" aria-hidden="true" data-rc-prof="0.45" data-num="07"></span>
+        <div class="rc-necesidad-texto">
+          <p class="rc-etiqueta">Capítulo 7 · Consultas legales</p>
+          <h2 class="rc-cap-titulo" id="cap-especialistas-t">Especialistas con corpus jurídico colombiano</h2>
+          <p class="rc-grande" data-rc-iluminar>Una consulta legal necesita respuestas apoyadas en normas reales, no en lo que un modelo general cree recordar.</p>
+        </div>
+      </div>
+      <div class="rc-momento rc-como rc-como--solo-texto" data-momento="como">
+        <div class="rc-como-fijo">
+          <div class="rc-como-texto">
+            <h3 class="rc-subtitulo">Cómo se resuelve</h3>
+            <p class="rc-como-p">MALLO tiene 26 asistentes especializados. Cuando tu consulta corresponde a uno, se resuelve su área y la pregunta va al Mentor jurídico de Cédula 360, que responde sobre un corpus jurídico colombiano.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rc-momento rc-gana" data-momento="gana">
+        <div class="rc-gana-texto">
+          <h3 class="rc-subtitulo">Lo que se gana</h3>
+          <p class="rc-beneficio">Las preguntas legales se responden sobre fuentes del derecho colombiano.</p>
+          <p class="rc-cifra"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M8 12l3 3 5-6"/></svg><span>26 asistentes especializados.</span></p>
+          <div class="rc-acciones-cap">
+            <button type="button" class="rc-btn-claro" data-rc-modo-btn="mapa"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v5"/><path d="M12 9H6v4"/><path d="M12 9h6v4"/><path d="M4 13h4v5H4z"/><path d="M16 13h4v5h-4z"/><path d="M10 2h4v3h-4z"/></svg> Ver en el mapa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="rc-cap" id="cap-transparencia" data-capitulo="transparencia" data-rc-escena="cap-transparencia" data-numero="8" data-titulo="Ves todo el proceso y te lo llevas" aria-labelledby="cap-transparencia-t" tabindex="-1">
+      <div class="rc-momento rc-necesidad" data-momento="necesidad">
+        <span class="rc-numero" aria-hidden="true" data-rc-prof="0.45" data-num="08"></span>
+        <div class="rc-necesidad-texto">
+          <p class="rc-etiqueta">Capítulo 8 · Todos</p>
+          <h2 class="rc-cap-titulo" id="cap-transparencia-t">Ves todo el proceso y te lo llevas</h2>
+          <p class="rc-grande" data-rc-iluminar>Una respuesta de IA sin saber qué modelo la dio ni qué pasos siguió es difícil de confiar y de citar.</p>
+        </div>
+      </div>
+      <div class="rc-momento rc-como rc-como--solo-texto" data-momento="como">
+        <div class="rc-como-fijo">
+          <div class="rc-como-texto">
+            <h3 class="rc-subtitulo">Cómo se resuelve</h3>
+            <p class="rc-como-p">Cada respuesta trae sus detalles en pestañas: el proceso seguido, el contexto de la conversación y los documentos cargados. La conversación completa o solo la última respuesta se exportan en Markdown.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rc-momento rc-gana" data-momento="gana">
+        <div class="rc-gana-texto">
+          <h3 class="rc-subtitulo">Lo que se gana</h3>
+          <p class="rc-beneficio">Sabes cómo se llegó a cada respuesta y te la llevas a tu documento.</p>
+          <p class="rc-cifra"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M8 12l3 3 5-6"/></svg><span>Exportación de la conversación o de la última respuesta.</span></p>
+          <div class="rc-acciones-cap">
+            <button type="button" class="rc-btn-claro" data-rc-modo-btn="mapa"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v5"/><path d="M12 9H6v4"/><path d="M12 9h6v4"/><path d="M4 13h4v5H4z"/><path d="M16 13h4v5h-4z"/><path d="M10 2h4v3h-4z"/></svg> Ver en el mapa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="rc-cap" id="cap-api" data-capitulo="api" data-rc-escena="cap-api" data-numero="9" data-titulo="Una API para integrarlo en otros sistemas" aria-labelledby="cap-api-t" tabindex="-1">
+      <div class="rc-momento rc-necesidad" data-momento="necesidad">
+        <span class="rc-numero" aria-hidden="true" data-rc-prof="0.45" data-num="09"></span>
+        <div class="rc-necesidad-texto">
+          <p class="rc-etiqueta">Capítulo 9 · Desarrolladores</p>
+          <h2 class="rc-cap-titulo" id="cap-api-t">Una API para integrarlo en otros sistemas</h2>
+          <p class="rc-grande" data-rc-iluminar>Lo que hace la interfaz también hace falta dentro de otras aplicaciones, sin abrir un navegador.</p>
+        </div>
+      </div>
+      <div class="rc-momento rc-como rc-como--solo-texto" data-momento="como">
+        <div class="rc-como-fijo">
+          <div class="rc-como-texto">
+            <h3 class="rc-subtitulo">Cómo se resuelve</h3>
+            <p class="rc-como-p">MALLO expone una API REST para enviar consultas y recibir la respuesta orquestada. Se autentica con una clave en la cabecera X-API-Key (la propia de MALLO o una de Cédula 360) y tiene su documentación interactiva.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rc-momento rc-gana" data-momento="gana">
+        <div class="rc-gana-texto">
+          <h3 class="rc-subtitulo">Lo que se gana</h3>
+          <p class="rc-beneficio">La orquestación de MALLO se usa desde cualquier sistema, con su propia clave.</p>
+          <p class="rc-cifra"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M8 12l3 3 5-6"/></svg><span>Autenticación con X-API-Key.</span></p>
+          <div class="rc-acciones-cap">
+            <a class="rc-btn-acento" href="/docs"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg> Ver la documentación de la API</a>
+            <button type="button" class="rc-btn-claro" data-rc-modo-btn="mapa"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v5"/><path d="M12 9H6v4"/><path d="M12 9h6v4"/><path d="M4 13h4v5H4z"/><path d="M16 13h4v5h-4z"/><path d="M10 2h4v3h-4z"/></svg> Ver en el mapa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="rc-extra sc" id="seguridad-comprobada" data-rc-escena="seguridad-comprobada" data-titulo="Seguridad comprobada" data-sc data-sc-quitar aria-labelledby="sc-t" tabindex="-1">
+      <div class="rc-momento" data-momento="extra">
+        <div class="sc-ancho">
+          <p class="rc-antetitulo">Seguridad comprobada</p>
+          <h2 class="rc-cap-titulo" id="sc-t">No te pedimos que nos creas: compruébalo</h2>
+          <p class="sc-lead">Herramientas públicas e independientes revisan este sitio: el cifrado de la conexión, las protecciones del navegador, la reputación ante los motores antimalware, el código y la accesibilidad. Aquí está lo que dicen, con la fecha de la medición, una captura real del informe y el enlace para que lo verifiques en la fuente.</p>
+          <div class="sc-resumen" data-sc-resumen hidden></div>
+          <div data-sc-lista></div>
+          <p class="sc-nota-pie">Publicamos aquí las verificaciones en las que hoy tenemos la calificación más alta. Cada semana se vuelven a medir de forma automática; si un resultado deja de cumplir, sale de esta página hasta que lo corregimos. En las capturas se omite la dirección del servidor. Para reportar una vulnerabilidad: <a href="/.well-known/security.txt">security.txt</a>.</p>
+        </div>
+      </div>
+    </section>
+    <section class="rc-cierre rc-momento" id="fin" data-rc-escena="fin" data-momento="cierre" aria-labelledby="rc-fin-t">
+      <div class="rc-cierre-texto">
+        <h2 class="rc-cap-titulo" id="rc-fin-t">Eso es MALLO</h2>
+        <p class="rc-grande">Evalúa tu consulta, elige el modelo, se recupera si falla, busca en la web y te muestra todo el proceso. Haz tu primera pregunta.</p>
+        <div class="rc-cta">
+          <a class="rc-btn-claro rc-btn-lg" href="#inicio" data-rc-ir="inicio"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 0114-5.3"/><path d="M18 3v4h-4"/><path d="M20 12a8 8 0 01-14 5.3"/><path d="M6 21v-4h4"/></svg> Volver a empezar</a>
+          <a class="rc-btn-acento rc-btn-lg" href="/">Abrir MALLO</a>
+          <a class="rc-btn-claro rc-btn-lg" href="/docs">Documentación de la API</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <section class="rc-mapa" data-rc-mapa hidden aria-labelledby="rc-mapa-t" tabindex="-1">
+    <div class="rc-mapa-cab">
+      <p class="rc-antetitulo">Mapa</p>
+      <h2 class="rc-cap-titulo" id="rc-mapa-t">MALLO, de un vistazo</h2>
+      <p class="rc-sub">9 capítulos: lo que resuelve cada uno y cómo. Elige uno para verlo en el recorrido.</p>
+    </div>
+    <ol class="rc-mapa-lista">
+      <li class="rc-mapa-tarjeta"><span class="rc-mapa-num">01</span><h3>Preguntas como en un chat, con tus documentos</h3><p>Chat con archivos adjuntos: PDF, imágenes y texto.</p><a class="rc-btn" href="#cap-consulta" data-rc-ir="cap-consulta">Verlo en el recorrido <svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li>
+      <li class="rc-mapa-tarjeta"><span class="rc-mapa-num">02</span><h3>Primero entiende qué le estás preguntando</h3><p>Complejidad de 0 a 1 y tipo de consulta antes de elegir.</p><a class="rc-btn" href="#cap-evaluacion" data-rc-ir="cap-evaluacion">Verlo en el recorrido <svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li>
+      <li class="rc-mapa-tarjeta"><span class="rc-mapa-num">03</span><h3>Elige el agente entre varios proveedores</h3><p>Selección del agente por especialidad entre varios proveedores.</p><a class="rc-btn" href="#cap-agentes" data-rc-ir="cap-agentes">Verlo en el recorrido <svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li>
+      <li class="rc-mapa-tarjeta"><span class="rc-mapa-num">04</span><h3>Si un modelo falla, responde otro</h3><p>Reintento automático con agentes de respaldo.</p><a class="rc-btn" href="#cap-respaldo" data-rc-ir="cap-respaldo">Verlo en el recorrido <svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li>
+      <li class="rc-mapa-tarjeta"><span class="rc-mapa-num">05</span><h3>Busca en la web cuando hace falta</h3><p>Búsqueda web opcional con buscadores en cascada.</p><a class="rc-btn" href="#cap-web" data-rc-ir="cap-web">Verlo en el recorrido <svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li>
+      <li class="rc-mapa-tarjeta"><span class="rc-mapa-num">06</span><h3>Meta-análisis y evaluación ética</h3><p>Combinar varias respuestas y revisar su ética, a elección.</p><a class="rc-btn" href="#cap-etapas" data-rc-ir="cap-etapas">Verlo en el recorrido <svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li>
+      <li class="rc-mapa-tarjeta"><span class="rc-mapa-num">07</span><h3>Especialistas con corpus jurídico colombiano</h3><p>26 asistentes que responden sobre corpus jurídico colombiano.</p><a class="rc-btn" href="#cap-especialistas" data-rc-ir="cap-especialistas">Verlo en el recorrido <svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li>
+      <li class="rc-mapa-tarjeta"><span class="rc-mapa-num">08</span><h3>Ves todo el proceso y te lo llevas</h3><p>Detalles del proceso en pestañas y exportación a Markdown.</p><a class="rc-btn" href="#cap-transparencia" data-rc-ir="cap-transparencia">Verlo en el recorrido <svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li>
+      <li class="rc-mapa-tarjeta"><span class="rc-mapa-num">09</span><h3>Una API para integrarlo en otros sistemas</h3><p>API REST con clave por cabecera y documentación interactiva.</p><a class="rc-btn" href="#cap-api" data-rc-ir="cap-api">Verlo en el recorrido <svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></a></li>
+    </ol>
+  </section>
+  <nav class="rc-barra" aria-label="Pasar de escena">
+    <button type="button" class="rc-btn" data-rc-anterior aria-label="Anterior"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <button type="button" class="rc-btn rc-barra-pos" data-rc-indice-abrir data-rc-posicion aria-haspopup="dialog">Portada</button>
+    <button type="button" class="rc-btn" data-rc-siguiente aria-label="Siguiente"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></button>
+  </nav>
+  <dialog class="rc-indice" id="rc-indice" aria-labelledby="rc-indice-t">
+    <div class="rc-indice-cab"><h2 id="rc-indice-t">Capítulos</h2><button type="button" class="rc-btn" data-rc-cerrar>Cerrar</button></div>
+    <div class="rc-indice-cuerpo">
+      <ol class="rc-indice-lista">
+        <li><a class="rc-tarjeta" href="#cap-consulta" data-rc-ir="cap-consulta" data-rc-indice-item><span class="rc-tarjeta-img"></span><span class="rc-tarjeta-num">01</span><span class="rc-tarjeta-titulo">Preguntas como en un chat, con tus documentos</span></a></li>
+        <li><a class="rc-tarjeta" href="#cap-evaluacion" data-rc-ir="cap-evaluacion" data-rc-indice-item><span class="rc-tarjeta-img"></span><span class="rc-tarjeta-num">02</span><span class="rc-tarjeta-titulo">Primero entiende qué le estás preguntando</span></a></li>
+        <li><a class="rc-tarjeta" href="#cap-agentes" data-rc-ir="cap-agentes" data-rc-indice-item><span class="rc-tarjeta-img"></span><span class="rc-tarjeta-num">03</span><span class="rc-tarjeta-titulo">Elige el agente entre varios proveedores</span></a></li>
+        <li><a class="rc-tarjeta" href="#cap-respaldo" data-rc-ir="cap-respaldo" data-rc-indice-item><span class="rc-tarjeta-img"></span><span class="rc-tarjeta-num">04</span><span class="rc-tarjeta-titulo">Si un modelo falla, responde otro</span></a></li>
+        <li><a class="rc-tarjeta" href="#cap-web" data-rc-ir="cap-web" data-rc-indice-item><span class="rc-tarjeta-img"></span><span class="rc-tarjeta-num">05</span><span class="rc-tarjeta-titulo">Busca en la web cuando hace falta</span></a></li>
+        <li><a class="rc-tarjeta" href="#cap-etapas" data-rc-ir="cap-etapas" data-rc-indice-item><span class="rc-tarjeta-img"></span><span class="rc-tarjeta-num">06</span><span class="rc-tarjeta-titulo">Meta-análisis y evaluación ética</span></a></li>
+        <li><a class="rc-tarjeta" href="#cap-especialistas" data-rc-ir="cap-especialistas" data-rc-indice-item><span class="rc-tarjeta-img"></span><span class="rc-tarjeta-num">07</span><span class="rc-tarjeta-titulo">Especialistas con corpus jurídico colombiano</span></a></li>
+        <li><a class="rc-tarjeta" href="#cap-transparencia" data-rc-ir="cap-transparencia" data-rc-indice-item><span class="rc-tarjeta-img"></span><span class="rc-tarjeta-num">08</span><span class="rc-tarjeta-titulo">Ves todo el proceso y te lo llevas</span></a></li>
+        <li><a class="rc-tarjeta" href="#cap-api" data-rc-ir="cap-api" data-rc-indice-item><span class="rc-tarjeta-img"></span><span class="rc-tarjeta-num">09</span><span class="rc-tarjeta-titulo">Una API para integrarlo en otros sistemas</span></a></li>
+        <li><a class="rc-tarjeta" href="#seguridad-comprobada" data-rc-ir="seguridad-comprobada" data-rc-indice-item><span class="rc-tarjeta-img rc-tarjeta-ico"><svg class="rc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><span class="rc-tarjeta-titulo">Seguridad comprobada</span></a></li>
+      </ol>
+    </div>
+  </dialog>
+</div>
+</body>
+</html>

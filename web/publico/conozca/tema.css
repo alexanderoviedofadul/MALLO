@@ -1,0 +1,8 @@
+/* tema.css — MALLO: colores y fuentes del manual de marca para el recorrido. Lo escribe generar-conozca.mjs
+   (kit 1.0.4) desde el «tema» de conozca.json: no editar a mano. */
+.rc-pagina, html.rc-raiz {
+  --rc-fondo: #262730; --rc-panel: #31333F; --rc-acento: #FF6B6B; --rc-acento-rgb: 255, 107, 107;
+  --rc-sobre-acento: #262730; --rc-texto: #F0F2F6;
+  --rc-fuente: 'Source Sans', 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --rc-fuente-titulos: 'Source Sans', 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}

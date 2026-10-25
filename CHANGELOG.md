@@ -6,6 +6,17 @@ y este proyecto se adhiere a [Versionado Semántico](https://semver.org/lang/es/
 
 ## [Unreleased] - 2026-08-09
 
+### Añadido (2026-10-25)
+- Recorrido inmersivo en **`/conozca/`** (kit «confianza y recorrido» 1.0.4): 9 capítulos en escenas, diapositivas y
+  mapa, con «Seguridad comprobada» (lee `/salud-publica/publico.json`, ninguna cifra a mano). Estático en `web/publico/`
+  que sirve Caddy con CSP estricta; fuente `web/conozca.json`. Entradas bajo el título, en la barra lateral y en la Guía
+  de Uso.
+
+### Seguridad (2026-10-25)
+- Caddy: CSP para la app (no tenía), COOP y CORP por tipo (websec-100 5/8 → 8/8 en los dos dominios).
+- El enlace «GitHub» de la barra lateral iba al nombre anterior de la cuenta (`bladealex9848`, libre tras el rename).
+- Doc: `docs/seguridad-comprobada-y-recorrido-2026-10-25.md` (incluye por qué este cambio se desplegó sin el webhook).
+
 ### Corregido
 - **El auto-deploy se rompió con el rename de la cuenta de GitHub, y no avisó.** El operador
   renombró su cuenta de `bladealex9848` a `alexanderoviedofadul`; el webhook validaba

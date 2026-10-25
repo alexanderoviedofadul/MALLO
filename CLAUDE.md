@@ -163,6 +163,13 @@ Acceder siempre a secretos vía `get_secret("KEY")`, no `os.environ` directo.
 
 ## Notas
 
+- **Recorrido `/conozca/` (25-oct-2026)**: estático de `web/publico/` que sirve **Caddy** (no Streamlit), con CSP
+  estricta; contenido en `web/conozca.json` (tuteo). La copia del kit (`web/publico/kit-confianza/`) no se edita aquí.
+  Regenerar con `generar-conozca.mjs web/conozca.json` (`--comprobar`). Ninguna cifra a mano en «Seguridad comprobada».
+- 🔴 **El webhook (`webhook-mallo.js`) reinicia con `pkill` + `nohup streamlit`, en paralelo a `mallo.service`**
+  (systemd, `Restart=always`): colisión de puerto y bucle de reinicios. Hasta que se corrija (que haga
+  `systemctl restart mallo`), desplegar con el webhook detenido: `git pull` + `systemctl restart mallo`. Doc:
+  `docs/seguridad-comprobada-y-recorrido-2026-10-25.md`.
 - `legacy_code/` contiene versiones antiguas (cache_manager, mallo_enhancer) que NO están en el flujo activo salvo el modo `--experimental`.
 - Logs en `mallo.log` (raíz). Niveles INFO/WARNING/ERROR.
 - `docs/DEV_NOTES.md` documenta correcciones técnicas concretas (p. ej. el workaround del argumento `proxies` en clientes Groq/Anthropic en `init_client`). Consultarlo antes de tocar la inicialización de clientes o la búsqueda YOU.
