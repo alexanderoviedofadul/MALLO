@@ -14,7 +14,7 @@ import httpx
 
 logger = logging.getLogger("mallo.ollama_web")
 
-BASE = "https://ollama.com/api"
+BASE = "http://127.0.0.1:8148/ollama.com/mallo/api"
 
 
 def web_search(query: str, api_key: str, max_results: int = 5,

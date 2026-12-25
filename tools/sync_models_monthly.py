@@ -198,7 +198,7 @@ Contexto web (puede ayudar):
 """
     try:
         r = httpx.post(
-            "https://ollama.com/v1/chat/completions",
+            "http://127.0.0.1:8148/ollama.com/mallo/v1/chat/completions",
             headers={"Authorization": f"Bearer {OLLAMA_KEY}", "Content-Type": "application/json"},
             json={"model": CLASSIFIER_MODEL,
                   "messages": [{"role": "user", "content": prompt}],

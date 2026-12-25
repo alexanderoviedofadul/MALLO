@@ -31,7 +31,7 @@ from load_secrets import load_secrets, get_secret  # noqa: E402
 load_secrets()
 from openai import OpenAI  # noqa: E402
 
-OLLAMA = OpenAI(api_key=get_secret("OLLAMA_CLOUD_API_KEY"), base_url="https://ollama.com/v1")
+OLLAMA = OpenAI(api_key=get_secret("OLLAMA_CLOUD_API_KEY"), base_url="http://127.0.0.1:8148/ollama.com/mallo/v1")
 JUDGE_MODEL = "gpt-oss:120b"   # juez (Ollama Cloud)
 
 # Tareas DISCRIMINANTES del flujo de MALLO (difíciles, con respuesta verificable,

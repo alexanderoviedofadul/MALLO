@@ -517,7 +517,7 @@ def check_ollama_cloud_api() -> bool:
     try:
         client = OpenAI(
             api_key=secrets["OLLAMA_CLOUD_API_KEY"],
-            base_url="https://ollama.com/v1",
+            base_url="http://127.0.0.1:8148/ollama.com/mallo/v1",
         )
         client.models.list()
         return True
